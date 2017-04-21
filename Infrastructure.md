@@ -1,0 +1,3 @@
+# Infrustructure
+
+On merge to master, Continuous Integration will compile the `src` folder to `build/codesplain.css` and `build/codesplain.css`. CI will then checkout the [maryvilledev/RunestoneComponents](https://github.com/maryvilledev/RunestoneComponents) repository and commit the build files as `Codesplain Bot`. It is then your responsibility to checkout https://github.com/maryvilledev/RunestoneComponents and verify proper behavior before creating a PR to merge back to https://github.com/Launch-Code/RunestoneComponents.
